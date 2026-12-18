@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+ ./vendor/bin/phpcbf --standard=PSR12#!/usr/bin/env bash
 
 function tear_down() {
   rm -f tests/EndToEndBash/Fixtures/*.fixed
