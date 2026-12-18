@@ -1,0 +1,9 @@
+{
+    "name": "kouratea/pizzalib",
+    "type": "library",
+    "require": { "php": ">=8.1" },
+    "require-dev": {
+        "phpstan/phpstan": "^2.4",
+        "squizlabs/php_codesniffer": "^4.0"
+    }
+}
